@@ -3,83 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="UH73osWS9EFH_Qy178Lyi5LEkM5wU1b-3OO9VsMGQEA" />
     <title>StudentMate</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .explore-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .explore-btn:hover {
+            background: #1d4ed8;
+        }
+    </style>
 </head>
+
 <body>
 
 <header>
-    <h1>🎓 StudentMate</h1>
-    <p>Your Smart Student Companion</p>
+    <h1>StudentMate</h1>
+    <p>Your Smart Companion for Student Life</p>
 </header>
 
 <nav>
-    <a href="#home">Home</a>
-    <a href="#tools">Student Tools</a>
-    <a href="#about">About</a>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume Builder</a>
+    <a href="calculator.html">Calculator</a>
 </nav>
 
-<section class="hero" id="home">
+<section class="hero">
     <h2>Welcome to StudentMate!</h2>
-    <p>Everything a student needs, in one place.</p>
-    <button onclick="welcomeMessage()">Get Started</button>
+    <p>Explore tools to help you in your student journey.</p>
 </section>
 
-<section id="tools">
-    <h2>Our Student Tools</h2>
+<section class="cards">
 
-    <div class="container">
-
-        <div class="card">
-            <h3>📄 Resume Builder</h3>
-            <p>Create your professional resume.</p>
-            <button onclick="openTool('resume')">Explore</button>
-        </div>
-
-        <div class="card">
-            <h3>💻 Project Ideas</h3>
-            <p>Discover interesting student projects.</p>
-            <button onclick="openTool('projects')">Explore</button>
-        </div>
-
-        <div class="card">
-            <h3>🎯 Placement Prep</h3>
-            <p>Prepare for interviews and placements.</p>
-            <button onclick="openTool('placement')">Explore</button>
-        </div>
-
-        <div class="card">
-            <h3>📚 Study Resources</h3>
-            <p>Find useful learning resources.</p>
-            <button onclick="openTool('study')">Explore</button>
-        </div>
-
-        <div class="card">
-            <h3>🧮 Calculator</h3>
-            <p>Calculate your academic scores.</p>
-            <button onclick="openTool('calculator')">Explore</button>
-        </div>
-
-        <div class="card">
-            <h3>🔍 Internship Finder</h3>
-            <p>Explore internships and career opportunities.</p>
-            <button onclick="openTool('internships')">Explore</button>
-        </div>
-
+    <!-- Resume Builder -->
+    <div class="card">
+        <h2>Resume Builder</h2>
+        <p>Create a professional resume for jobs and internships.</p>
+        <a href="resume.html" class="explore-btn">Explore</a>
     </div>
-</section>
 
-<section id="about">
-    <h2>About StudentMate</h2>
-    <p>StudentMate helps students with studies, projects, resumes and career preparation.</p>
+    <!-- Project Ideas -->
+    <div class="card">
+        <h2>Project Ideas</h2>
+        <p>Explore innovative project ideas for engineering and college students.</p>
+        <a href="https://github.com/topics/student-project"
+           target="_blank" rel="noopener noreferrer" class="explore-btn">Explore</a>
+    </div>
+
+    <!-- Placement Prep -->
+    <div class="card">
+        <h2>Placement Prep</h2>
+        <p>Practice aptitude, reasoning and interview questions.</p>
+        <a href="https://www.indiabix.com/"
+           target="_blank" rel="noopener noreferrer" class="explore-btn">Explore</a>
+    </div>
+
+    <!-- Study Resources -->
+    <div class="card">
+        <h2>Study Resources</h2>
+        <p>Learn new subjects with free educational resources.</p>
+        <a href="https://www.khanacademy.org/"
+           target="_blank" rel="noopener noreferrer" class="explore-btn">Explore</a>
+    </div>
+
+    <!-- Calculator -->
+    <div class="card">
+        <h2>Calculator</h2>
+        <p>Calculate percentages and convert CGPA into percentage.</p>
+        <a href="calculator.html" class="explore-btn">Explore</a>
+    </div>
+
+    <!-- Internship Finder -->
+    <div class="card">
+        <h2>Internship Finder</h2>
+        <p>Discover internship opportunities for students.</p>
+        <a href="https://internshala.com/internships/"
+           target="_blank" rel="noopener noreferrer" class="explore-btn">Explore</a>
+    </div>
+
 </section>
 
 <footer>
-    <p>© 2026 StudentMate | Made for Students ❤️</p>
+    <p>© 2026 StudentMate | Made for Students</p>
 </footer>
-
-<script src="script.js"></script>
 
 </body>
 </html>
