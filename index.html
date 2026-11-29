@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 StudentMate</h1>
+    <p>Your Smart Student Companion</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#tools">Student Tools</a>
+    <a href="#about">About</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to StudentMate!</h2>
+    <p>Everything a student needs, in one place.</p>
+    <button onclick="welcomeMessage()">Get Started</button>
+</section>
+
+<section id="tools">
+    <h2>Our Student Tools</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>📄 Resume Builder</h3>
+            <p>Create your professional resume.</p>
+            <button onclick="openTool('resume')">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>💻 Project Ideas</h3>
+            <p>Discover interesting student projects.</p>
+            <button onclick="openTool('projects')">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Placement Prep</h3>
+            <p>Prepare for interviews and placements.</p>
+            <button onclick="openTool('placement')">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>📚 Study Resources</h3>
+            <p>Find useful learning resources.</p>
+            <button onclick="openTool('study')">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>🧮 Calculator</h3>
+            <p>Calculate your academic scores.</p>
+            <button onclick="openTool('calculator')">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>🔍 Internship Finder</h3>
+            <p>Explore internships and career opportunities.</p>
+            <button onclick="openTool('internships')">Explore</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About StudentMate</h2>
+    <p>StudentMate helps students with studies, projects, resumes and career preparation.</p>
+</section>
+
+<footer>
+    <p>© 2026 StudentMate | Made for Students ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

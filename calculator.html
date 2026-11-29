@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentMate Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background: #142b50;
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .calculator {
+            background: white;
+            max-width: 450px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #142b50;
+        }
+
+        .result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🧮 StudentMate Calculator</h1>
+    <p>Calculate your academic scores</p>
+</header>
+
+<div class="calculator">
+
+    <h2>Percentage Calculator</h2>
+
+    <input type="number" id="obtained" placeholder="Enter obtained marks">
+
+    <input type="number" id="total" placeholder="Enter total marks">
+
+    <button onclick="calculatePercentage()">Calculate Percentage</button>
+
+    <div class="result" id="result"></div>
+
+</div>
+
+<div class="calculator">
+
+    <h2>CGPA to Percentage</h2>
+
+    <input type="number" id="cgpa" placeholder="Enter your CGPA" step="0.01">
+
+    <button onclick="calculateCGPA()">Calculate</button>
+
+    <div class="result" id="cgpaResult"></div>
+
+</div>
+
+<a href="index.html" class="back">← Back to StudentMate Home</a>
+
+<script>
+
+function calculatePercentage() {
+
+    let obtained = Number(document.getElementById("obtained").value);
+    let total = Number(document.getElementById("total").value);
+
+    if (document.getElementById("obtained").value === "" ||
+        document.getElementById("total").value === "" ||
+        total <= 0 || obtained < 0 || obtained > total) {
+
+        document.getElementById("result").innerText =
+            "Please enter valid marks.";
+
+        return;
+    }
+
+    let percentage = (obtained / total) * 100;
+
+    document.getElementById("result").innerText =
+        "Your Percentage: " + percentage.toFixed(2) + "%";
+}
+
+function calculateCGPA() {
+
+    let cgpa = Number(document.getElementById("cgpa").value);
+
+    if (document.getElementById("cgpa").value === "" ||
+        cgpa < 0 || cgpa > 10) {
+
+        document.getElementById("cgpaResult").innerText =
+            "Please enter CGPA between 0 and 10.";
+
+        return;
+    }
+
+    let percentage = cgpa * 9.5;
+
+    document.getElementById("cgpaResult").innerText =
+        "Approx. Percentage: " + percentage.toFixed(2) + "%";
+}
+
+</script>
+
+</body>
+</html>

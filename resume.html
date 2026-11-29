@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudentMate Resume Builder</title>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    background: #142b50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 95%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: Arial;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #142b50;
+}
+
+#resumeOutput {
+    margin-top: 30px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    display: none;
+    background: white;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin: 20px;
+    text-decoration: none;
+    color: #2563eb;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📄 Resume Builder</h1>
+    <p>Create your professional resume with StudentMate</p>
+</header>
+
+<div class="container">
+
+    <h2>Enter Your Details</h2>
+
+    <input type="text" id="name" placeholder="Full Name">
+
+    <input type="email" id="email" placeholder="Email Address">
+
+    <input type="text" id="phone" placeholder="Phone Number">
+
+    <input type="text" id="education" placeholder="Education">
+
+    <input type="text" id="skills" placeholder="Skills">
+
+    <textarea id="projects" placeholder="Projects" rows="4"></textarea>
+
+    <textarea id="experience" placeholder="Experience / Internship" rows="4"></textarea>
+
+    <textarea id="objective" placeholder="Career Objective" rows="4"></textarea>
+
+    <button onclick="generateResume()">Generate Resume</button>
+
+    <button onclick="window.print()">Download / Print Resume</button>
+
+    <div id="resumeOutput"></div>
+
+</div>
+
+<a href="index.html" class="back">← Back to StudentMate Home</a>
+
+<script>
+
+function generateResume() {
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let education = document.getElementById("education").value;
+    let skills = document.getElementById("skills").value;
+    let projects = document.getElementById("projects").value;
+    let experience = document.getElementById("experience").value;
+    let objective = document.getElementById("objective").value;
+
+    if (!name || !email) {
+        alert("Please enter your name and email.");
+        return;
+    }
+
+    let output = document.getElementById("resumeOutput");
+
+    output.style.display = "block";
+
+    output.innerHTML = `
+        <h1>${name}</h1>
+        <p>Email: ${email} | Phone: ${phone}</p>
+
+        <hr>
+
+        <h2>Career Objective</h2>
+        <p>${objective}</p>
+
+        <h2>Education</h2>
+        <p>${education}</p>
+
+        <h2>Skills</h2>
+        <p>${skills}</p>
+
+        <h2>Projects</h2>
+        <p>${projects}</p>
+
+        <h2>Experience</h2>
+        <p>${experience}</p>
+    `;
+}
+
+</script>
+
+</body>
+</html>
